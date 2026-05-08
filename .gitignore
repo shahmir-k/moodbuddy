@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# AI image generation scratch dir — curated assets are copied into assets/
+generated_imgs/
+
+# Playwright MCP test artifacts
+.playwright-mcp/
+
+# Editor / tooling intent files
+.edp_intent/
+
+# Debug screenshots dropped at repo root during development
+/*.png
+!assets/**/*.png
+
+# Local environment overrides
+*.local
+.env
+.env.local

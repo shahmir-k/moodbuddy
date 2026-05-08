@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>moodbuddy</title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #f4ece0;
+            min-height: 100vh;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 12px;
+            box-sizing: border-box;
+        }
+        h1 {
+            color: #444;
+            font-size: 22px;
+            margin: 0 0 8px;
+        }
+        #game-container {
+            width: 100%;
+            max-width: 900px;
+            aspect-ratio: 4 / 3;
+        }
+    </style>
+</head>
+<body>
+    <h1>moodbuddy</h1>
+    <div id="game-container"></div>
+
+    <script src="node_modules/phaser/dist/phaser.min.js"></script>
+
+    <!-- Utilities and data (load order matters: dependencies first) -->
+    <script src="src/utils.js"></script>
+    <script src="src/storage.js"></script>
+    <script src="src/data.js"></script>
+    <script src="src/buddy.js"></script>
+    <script src="src/particles.js"></script>
+    <script src="src/insights.js"></script>
+    <script src="src/audio.js"></script>
+
+    <!-- Scenes -->
+    <script src="src/scenes/BootScene.js"></script>
+    <script src="src/scenes/PreloadScene.js"></script>
+    <script src="src/scenes/CharacterCreatorScene.js"></script>
+    <script src="src/scenes/HomeScene.js"></script>
+    <script src="src/scenes/MoodLogScene.js"></script>
+    <script src="src/scenes/JournalScene.js"></script>
+    <script src="src/scenes/WardrobeScene.js"></script>
+    <script src="src/scenes/UnlockScene.js"></script>
+    <script src="src/scenes/StatsScene.js"></script>
+    <script src="src/scenes/OnboardingScene.js"></script>
+    <script src="src/scenes/SettingsScene.js"></script>
+
+    <!-- Game config (must be last; references the scene classes above) -->
+    <script src="game.js"></script>
+</body>
+</html>
